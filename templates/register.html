@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome User</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 100px; }
+        .form-box { width: 300px; margin: auto; }
+        input, button { width: 100%; padding: 10px; margin: 5px 0; }
+        button { background-color: orange; color: white; border: none; }
+    </style>
+</head>
+<body>
+    <h2>Welcome User</h2>
+    <p>Please enter your details.</p>
+    <div class="form-box">
+        <form method="POST">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

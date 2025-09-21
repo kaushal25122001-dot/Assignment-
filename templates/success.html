@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Successful</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 100px; }
+        table { margin: auto; border-collapse: collapse; width: 60%; }
+        th, td { border: 1px solid black; padding: 10px; }
+    </style>
+</head>
+<body>
+    <h2>Registration Successful</h2>
+    <p>Your details are submitted successfully</p>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Birthday</th>
+            <th>Email</th>
+        </tr>
+        <tr>
+            <td>{{ user.name }}</td>
+            <td>{{ user.birth_date }}</td>
+            <td>{{ user.email }}</td>
+        </tr>
+    </table>
+</body>
+</html>
